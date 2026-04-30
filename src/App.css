@@ -1,0 +1,7 @@
+.rootDiv {
+    width: 300px;
+    justify-self: center;
+    padding: 0px;
+    border-style: solid;
+    border-color: #dedede;
+}

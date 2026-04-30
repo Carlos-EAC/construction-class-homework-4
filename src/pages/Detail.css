@@ -1,0 +1,28 @@
+.detail {
+  padding: 10px 7px 10px;
+}
+
+p {
+  margin: 8px 8px;
+}
+
+#userName {
+  font-weight: bold;
+  margin: 0px 0px 2px;
+}
+
+#userID {
+  font-size: 0.9rem;
+  color: grey;
+  margin: 2px 0px 8px;
+}
+
+#otherUserDetails {
+  list-style-type: none;
+  padding: 0px;
+  margin: 8px 0px 0px;
+}
+
+#otherUserDetails > li {
+  margin: 4px 0px;
+}

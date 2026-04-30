@@ -1,0 +1,32 @@
+.home {
+  padding: 10px 7px 10px;
+}
+
+#homeTitle {
+  font-weight: bold;
+  margin: 0px;
+}
+
+#homeExplanation {
+  margin: 8px 0px;
+}
+
+#searchInput {
+  font-size: 1.1rem;
+  color: grey;
+  -webkit-appearance: none;
+  width: 50px;
+}
+
+/* remove the arrows in the number field as they aren't useful here */
+/* There's another "feature" to change the number when the field is selected and the user scrolls.
+Would love to disable it but I couldn't find a simple way. */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#searchButton {
+  font-size: 1.1rem;
+}
