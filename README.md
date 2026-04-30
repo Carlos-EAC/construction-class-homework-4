@@ -1,1 +1,2 @@
-
+# Tarea #4 - Buscador de usuarios
+El sitio recibe un id de usuario. Al hacer click en *Buscar* se muestran los datos del usuario proporcionados por el API de ejemplo https://jsonplaceholder.typicode.com/users/1. Se incluye una barra de navegación para regresar a la página principal. Además incluye manejo de errores.

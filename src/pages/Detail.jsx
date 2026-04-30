@@ -15,6 +15,7 @@ function Detail() {
     )
   }
 
+  // I should ideally make the URL a constant
   useEffect(() => {
     setUser("loading");
     fetch(`https://jsonplaceholder.typicode.com/users/${id}`)
